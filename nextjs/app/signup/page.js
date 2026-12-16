@@ -23,7 +23,7 @@ export default function SignupPage() {
 
     const form = event.currentTarget;
     const signupData = Object.fromEntries(new FormData(form).entries());
-    const apiUrl = ("http://localhost:3001").replace(/\/$/, "");
+    const apiUrl = process.env.NEXT_PUBLIC_API_URL?.replace(/\/$/, "");
 
     try {
       const response = await fetch(`${apiUrl}/users`, {

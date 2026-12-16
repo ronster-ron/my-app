@@ -4,7 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 
-const API_URL = ("http://localhost:3001").replace(/\/$/, "");
+const API_URL = process.env.NEXT_PUBLIC_API_URL?.replace(/\/$/, "");
 const inputClassName =
   "mt-2 w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-blue-500 focus:ring-4 focus:ring-blue-100";
 
