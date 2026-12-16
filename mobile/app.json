@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "mobile",
-    "slug": "mobile",
+    "slug": "my-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -45,9 +45,9 @@
         }
       },
       "eas": {
-        "projectId": "e8c47ff4-9d09-4893-b2ee-09a99682e264"
+        "projectId": "2d1ced86-9e73-4b8b-b11b-48656cda8a50"
       }
     },
-    "owner": "roni-ronster"
+    "owner": "roni-ronsters-team"
   }
 }
