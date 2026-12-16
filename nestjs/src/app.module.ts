@@ -10,7 +10,10 @@ const webOrigin = process.env.WEB_ORIGIN ?? 'http://localhost:3000';
   imports: [
     AuthenticationModule.forRoot({
       allowInMemoryStorage: true,
-      session: { trustedOrigins: [webOrigin] },
+      session: {
+        trustedOrigins: [webOrigin],
+        cookie: { sameSite: 'none', secure: true },
+      },
     }),
   ],
   controllers: [AppController],
