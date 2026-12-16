@@ -4,11 +4,13 @@ import { AppController } from './app.controller.js';
 import { AppService } from './app.service.js';
 import { AppSessionAuth } from './session-auth.provider.js';
 
+const webOrigin = process.env.WEB_ORIGIN ?? 'http://localhost:3000';
+
 @Module({
   imports: [
     AuthenticationModule.forRoot({
       allowInMemoryStorage: true,
-      session: { trustedOrigins: ['http://localhost:3000'] },
+      session: { trustedOrigins: [webOrigin] },
     }),
   ],
   controllers: [AppController],
