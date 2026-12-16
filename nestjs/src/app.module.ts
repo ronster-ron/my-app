@@ -7,6 +7,7 @@ import { AppSessionAuth } from './session-auth.provider.js';
 @Module({
   imports: [
     AuthenticationModule.forRoot({
+      allowInMemoryStorage: true,
       session: { trustedOrigins: ['http://localhost:3000'] },
     }),
   ],
